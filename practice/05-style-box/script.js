@@ -9,3 +9,9 @@
 // The box has a "tomato" background, "white" text, font size "24px" and width "200px".
 
 // your code
+const box = document.querySelector("#box");
+
+box.style.backgroundColor = "tomato";
+box.style.color = "white";
+box.style.fontSize = "24px";
+box.style.width = "200px";

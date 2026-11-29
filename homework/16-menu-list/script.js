@@ -14,5 +14,13 @@ const dishes = [
   { name: "Rice", price: 3, available: false },
   { name: "Fish", price: 6, available: true },
 ];
-
 // your code
+
+const cards = document.querySelectorAll(".card");
+
+cards.forEach((card, index) => {
+  const dish = dishes[index];
+  card.textContent = `${dish.name} - ${dish.price} OMR`;
+
+  if (!dish.available) {card.classList.add("sold-out");}
+});

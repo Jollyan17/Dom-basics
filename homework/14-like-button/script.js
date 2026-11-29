@@ -10,3 +10,37 @@
 // Click again: 10 likes, button "Like".
 
 // your code
+const likeButton = document.querySelector("#like-btn");
+const likesText = document.querySelector("#likes");
+
+let likes = 10;
+
+likeButton.addEventListener("click", () => {
+  const isLiked = likeButton.classList.toggle("liked");
+
+  likes = isLiked ? likes + 1 : likes - 1;
+  likeButton.textContent = isLiked ? "Liked" : "Like";
+  likesText.textContent = likes;
+});
+
+
+
+
+
+// const likeButton = document.querySelector("#like-btn");
+// const likesText = document.querySelector("#likes");
+// let likes = 10;
+
+// likeButton.addEventListener("click", () => {
+//   if (likeButton.classList.contains("liked")) {
+//     likes--;
+//     likeButton.classList.remove("liked");
+//     likeButton.textContent = "Like";
+//   } else {
+//     likes++;
+//     likeButton.classList.add("liked");
+//     likeButton.textContent = "Liked";
+//   }
+
+//   likesText.textContent = likes;
+// });
